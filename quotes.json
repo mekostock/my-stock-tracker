@@ -1,57 +1,57 @@
 {
   "nvda": {
-    "price": 150.57,
-    "change": 0.0531596783839352,
-    "date": "2026-12-03",
-    "after": null,
-    "afterChange": null,
-    "pre": 143.969,
-    "preChange": -4.38
+    "price": 138.81,
+    "change": -7.761313044056088,
+    "date": "2026-12-04",
+    "after": 138.27,
+    "afterChange": -0.26,
+    "pre": null,
+    "preChange": null
   },
   "qqq": {
-    "price": 672.16,
-    "change": 3.2519700763452524,
-    "date": "2026-12-03",
-    "after": null,
-    "afterChange": null,
-    "pre": 657.75,
-    "preChange": -2.14
+    "price": 654.41,
+    "change": 0.5253536920689963,
+    "date": "2026-12-04",
+    "after": 654.1917,
+    "afterChange": -0.06,
+    "pre": null,
+    "preChange": null
   },
   "tsla": {
-    "price": 424.76,
-    "change": 6.189999999999998,
-    "date": "2026-12-03",
-    "after": null,
-    "afterChange": null,
-    "pre": 413.555,
-    "preChange": -2.64
+    "price": 410.65,
+    "change": 2.6624999999999943,
+    "date": "2026-12-04",
+    "after": 411.3,
+    "afterChange": 0.19,
+    "pre": null,
+    "preChange": null
   },
   "spy": {
-    "price": 739.18,
-    "change": 1.491102811950777,
-    "date": "2026-12-03",
-    "after": null,
-    "afterChange": null,
-    "pre": 731.9582,
-    "preChange": -0.98
+    "price": 728.08,
+    "change": -0.032952548330405465,
+    "date": "2026-12-04",
+    "after": 727.7485,
+    "afterChange": -0.05,
+    "pre": null,
+    "preChange": null
   },
   "msft": {
-    "price": 467.11,
-    "change": -5.222684386730244,
-    "date": "2026-12-03",
-    "after": null,
-    "afterChange": null,
-    "pre": 457.7925,
-    "preChange": -1.99
+    "price": 450.0,
+    "change": -8.694328903317444,
+    "date": "2026-12-04",
+    "after": 449.9975,
+    "afterChange": -0.0,
+    "pre": null,
+    "preChange": null
   },
   "aapl": {
-    "price": 346.85,
-    "change": -3.2604451386177264,
-    "date": "2026-12-03",
-    "after": null,
-    "afterChange": null,
-    "pre": 348.6,
-    "preChange": 0.5
+    "price": 345.87,
+    "change": -3.533775868801254,
+    "date": "2026-12-04",
+    "after": 345.6288,
+    "afterChange": -0.02,
+    "pre": null,
+    "preChange": null
   },
-  "updated": "2026-12-04 09:19 UTC"
+  "updated": "2026-12-04 21:25 UTC"
 }
