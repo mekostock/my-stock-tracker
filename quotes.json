@@ -3,8 +3,8 @@
     "price": 138.81,
     "change": -7.761313044056088,
     "date": "2026-12-04",
-    "after": 138.27,
-    "afterChange": -0.26,
+    "after": null,
+    "afterChange": null,
     "pre": null,
     "preChange": null
   },
@@ -12,8 +12,8 @@
     "price": 654.41,
     "change": 0.5253536920689963,
     "date": "2026-12-04",
-    "after": 654.1917,
-    "afterChange": -0.06,
+    "after": null,
+    "afterChange": null,
     "pre": null,
     "preChange": null
   },
@@ -21,8 +21,8 @@
     "price": 410.65,
     "change": 2.6624999999999943,
     "date": "2026-12-04",
-    "after": 411.3,
-    "afterChange": 0.19,
+    "after": null,
+    "afterChange": null,
     "pre": null,
     "preChange": null
   },
@@ -30,8 +30,8 @@
     "price": 728.08,
     "change": -0.032952548330405465,
     "date": "2026-12-04",
-    "after": 727.7485,
-    "afterChange": -0.05,
+    "after": null,
+    "afterChange": null,
     "pre": null,
     "preChange": null
   },
@@ -39,8 +39,8 @@
     "price": 450.0,
     "change": -8.694328903317444,
     "date": "2026-12-04",
-    "after": 449.9975,
-    "afterChange": -0.0,
+    "after": null,
+    "afterChange": null,
     "pre": null,
     "preChange": null
   },
@@ -48,10 +48,10 @@
     "price": 345.87,
     "change": -3.533775868801254,
     "date": "2026-12-04",
-    "after": 345.6288,
-    "afterChange": -0.02,
+    "after": null,
+    "afterChange": null,
     "pre": null,
     "preChange": null
   },
-  "updated": "2026-12-04 21:25 UTC"
+  "updated": "2026-12-05 02:59 UTC"
 }
