@@ -1,57 +1,57 @@
 {
   "nvda": {
-    "price": 123.28,
-    "change": -7.182653214877272,
-    "date": "2026-12-16",
+    "price": 137.27,
+    "change": 9.317512144620546,
+    "date": "2026-12-17",
     "after": null,
     "afterChange": null,
     "pre": null,
     "preChange": null
   },
   "qqq": {
-    "price": 638.94,
-    "change": -2.2564212394254155,
-    "date": "2026-12-16",
+    "price": 664.62,
+    "change": 5.061650331963323,
+    "date": "2026-12-17",
     "after": null,
     "afterChange": null,
     "pre": null,
     "preChange": null
   },
   "tsla": {
-    "price": 363.56,
-    "change": 4.165950375336664,
-    "date": "2026-12-16",
+    "price": 376.68,
+    "change": 8.281829419035848,
+    "date": "2026-12-17",
     "after": null,
     "afterChange": null,
     "pre": null,
     "preChange": null
   },
   "spy": {
-    "price": 696.15,
-    "change": -3.9461883408071783,
-    "date": "2026-12-16",
+    "price": 717.06,
+    "change": 1.9275053304903973,
+    "date": "2026-12-17",
     "after": null,
     "afterChange": null,
     "pre": null,
     "preChange": null
   },
   "msft": {
-    "price": 422.29,
-    "change": -7.774793072572008,
-    "date": "2026-12-16",
+    "price": 441.103,
+    "change": -0.11254528985507564,
+    "date": "2026-12-17",
     "after": null,
     "afterChange": null,
     "pre": null,
     "preChange": null
   },
   "aapl": {
-    "price": 326.57,
-    "change": -7.295540352570469,
-    "date": "2026-12-16",
+    "price": 329.655,
+    "change": -3.448730340040428,
+    "date": "2026-12-17",
     "after": null,
     "afterChange": null,
     "pre": null,
     "preChange": null
   },
-  "updated": "2026-12-17 01:57 UTC"
+  "updated": "2026-12-17 18:20 UTC"
 }
